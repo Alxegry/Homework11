@@ -1,5 +1,3 @@
-import java.time.LocalDate;
-
 public class Main {
 
     //        Задача 1 (метод)
@@ -15,14 +13,13 @@ public class Main {
 
     //        Задача 2 (метод)
     public static String identifyMessage(int system, int year) {
-        int currentYear = LocalDate.now().getYear();
-        if (system == 0 && year < currentYear) {
+        if (system == 0 && year < 2015) {
             return "Установите облегченную версию приложения для iOS по ссылке";
-        } else if (system == 0 && year == currentYear) {
+        } else if (system == 0) {
             return "Установите версию приложения для iOS по ссылке";
-        } else if (system == 1 && year < currentYear) {
+        } else if (system == 1 && year < 2015) {
             return "Установите облегченную версию приложения для Android по ссылке";
-        } else if (system == 1 && year == currentYear) {
+        } else if (system == 1) {
             return "Установите версию приложения для Android по ссылке";
         }
         return "Error";
@@ -54,7 +51,7 @@ public class Main {
 
 //        Задача 2
         int operationSystem = 0;
-        int clientDeviceYear = 2020;
+        int clientDeviceYear = 2015;
         System.out.println(identifyMessage(operationSystem, clientDeviceYear));
         System.out.println("\n");
 
